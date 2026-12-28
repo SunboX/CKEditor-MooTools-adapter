@@ -1,6 +1,8 @@
 CKEditor MooTools adapter
 ===
 
+[![AI-assisted PRs welcome](https://img.shields.io/badge/AI--assisted_PRs-welcome-brightgreen)](AI_POLICY.md)
+
 MooTools adapter for the famous [CKEditor](http://ckeditor.com/) provides easy use of basic CKEditor functions and access to internal API. It also integrates some aspects of CKEditor with MooTools framework.
 
 Every element can be converted to working editor.
